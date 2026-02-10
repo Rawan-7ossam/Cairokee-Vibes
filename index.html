@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap-5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>audioTask</title>
+</head>
+<body>
+    
+<audio autoplay src="audios/audio1.mp3"></audio>
+
+
+<main class=" d-flex justify-content-center align-items-center" style="height: 100vh;">
+
+    <div class="container w-75 w-md-50  rounded-5 shadow-sm border border-1 py-5 bg-light" >
+            <div class="img-div w-75 overflow-hidden  mx-auto  rounded-5 mb-3" >
+                <img id="image" src="images/img1.PNG " alt="" class="w-100 object-fit-cover" >
+            </div>
+            <div class="duration-div w-75 mx-auto">
+                <input id="duration-range" type="range" min="0"  value="0" class="w-100">
+                <div class="duration d-flex justify-content-between">
+                    <P id="current-time">00.00</P>
+                    <P id="duration-value"></P>
+                </div>
+            </div>
+            <p id="title" class="text-center h1 mb-5">Samurai</p>
+            <div class="btn-control d-flex justify-content-center gap-5 fs-3 mb-5">
+                <i id="backward" class="fa-solid fa-backward"></i>
+               <i id="play"  class="fa-solid fa-play"></i>
+               <i id="pause" class="fa-solid fa-pause"></i>
+               <i id="stop" class="fa-solid fa-stop"></i>
+               <i id="forward" class="fa-solid fa-forward"></i>
+              
+            </div>
+
+            <div class="volume-div w-50 mx-auto d-flex justify-content-center align-items-center gap-3">
+                <i id="mute" class="fa-solid fa-volume-xmark"></i>
+                <input id="volume-range" type="range" class="w-100" value="1" min="0" max="1" step="0.01">
+                <i class="fa-solid fa-volume-high"></i>
+                 <i id="rate" class="fa-solid fa-gauge-high"></i>
+
+            </div>
+           
+    </div>
+</main>
+
+
+
+
+
+
+    <script src="bootstrap-5.3.8/dist/js/bootstrap.bundle.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+input[type="range"]{
+    /* appearance: none; */
+    cursor: pointer;
+    background-color: #aaaaaa;
+    height: 7px;
+    border-radius: 10px;
+}
+
+i{
+    cursor: pointer;
+    transition: all .5s;
+}
+
+i:hover{
+    transform: translatey(-10px);
+   
+}
+
+main{
+    background-image: url(images/cover6.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.container{
+    background-color: transparent !important;
+}
+
+body{
+    color: aliceblue;
+}
